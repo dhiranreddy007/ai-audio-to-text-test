@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ai-audio-to-text
+  title: "ai-audio-to-text"
+  description: An AI-powered audio transcription application
+  tags: [ai, python, whisper, asr, transcription, streamlit]
+  annotations:
+    github.com/project-slug: testdemorepo/ai-audio-to-text
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: ai-audio-to-text
+    backstage.io/kubernetes-namespace: development
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/team-transformation
+  system: system:default/unisys

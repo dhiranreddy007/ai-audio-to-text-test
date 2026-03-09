@@ -1,0 +1,8 @@
+site_name: "ai-audio-to-text Documentation"
+site_description: "Technical documentation for ai-audio-to-text"
+nav:
+  - Home: index.md
+plugins:
+  - techdocs-core
+extra_css:
+  - stylesheets/unisys.css
